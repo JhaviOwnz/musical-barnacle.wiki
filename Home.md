@@ -1,4 +1,4 @@
-Welcome to the musical-barnacle wiki!
+## Welcome to the musical-barnacle wiki!
 
   
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus imperdiet nisi in enim imperdiet, nec hendrerit enim 
